@@ -1,9 +1,8 @@
 The following imports are likely all the necessary components for creating a custom parser that works with everything else.
 ```python
-from block import Block, BlockType
-from captionsFormat import CaptionsFormat, captionsDetector, captionsReader, captionsWriter
-from microTime import MicroTime as MT
-from styling import Styling
+from pycaptions.development import CaptionsFormat, Block, BlockType, captionsDetector, captionsReader, captionsWriter
+from pycaptions import MicroTime as MT
+from pycaptions.styling import Styling
 ```
 
 ## Custom detector
@@ -45,5 +44,5 @@ class Custom(CaptionsFormat):
     _read = customReader
     _save = customSaver
 
-    from {format} import {format_save_function}
+    from pycaptions.{format}.functions import {format_save_function}
 ```
